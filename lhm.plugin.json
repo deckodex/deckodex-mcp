@@ -4,7 +4,7 @@
   "cloudEndpoint": "https://deckodex.com/mcp",
   "description": "Gundam Card Game cards, prices, tournament meta, and your Deckodex collection and decks. Look up any card with rulings and TCGplayer, CardTrader and Cardmarket prices, see price trends and market movers, check the tier list and top decklists, validate and price decklists, and — after signing in with your Deckodex account (OAuth) — read your own collection, decks, set completion and collection value.",
   "homepage": "https://deckodex.com/assistant",
-  "icon": "https://raw.githubusercontent.com/markomatic507/deckodex-mcp/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/deckodex/deckodex-mcp/main/icon.png",
   "identifier": "deckodex",
   "name": "Deckodex",
   "tags": [
